@@ -30,6 +30,13 @@ Open http://localhost:8000/ in your browser. The app also works on GitHub Pages 
 - `style.css` — responsive visual styles
 - `app.js` — workspace, forms, storage, and backup logic
 - `mark.svg` — original app mark
+- `test.js` — dependency-free smoke tests
+
+Run the tests with Node.js 18 or later.
+
+```powershell
+node --test test.js
+```
 
 ## Publish
 
