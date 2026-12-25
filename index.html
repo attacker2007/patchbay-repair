@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#19343d">
+  <meta name="description" content="Patchbay is a local-first notebook for household repairs, spare parts, and follow-up checks.">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <title>Patchbay — Home repair notebook</title>
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="#overview" aria-label="Patchbay overview"><img src="mark.svg" alt=""><span>Patchbay<small>HOME WORKSHOP</small></span></a>
+      <div class="nav-label">WORKSPACE</div>
+      <nav aria-label="Workspace" id="navigation"></nav>
+      <div class="side-bottom"><div class="local-card"><span class="local-dot"></span><strong>Local workspace</strong><p>Your notes stay in this browser.</p></div><button class="side-action" id="backup">Export backup <span>↗</span></button><button class="side-action" id="restore">Import backup <span>↗</span></button><button class="side-action" data-action="clear">Clear workspace <span>↗</span></button></div>
+    </aside>
+    <main>
+      <header class="topbar"><div class="crumb"><span class="crumb-icon">▦</span> Workshop <span class="slash">/</span> <strong id="crumb-current">Overview</strong></div><div class="top-right"><span class="saved"><i></i> Saved locally</span><button class="primary" id="new-repair"><span>＋</span> New repair</button></div></header>
+      <div class="content" id="content"></div>
+      <footer>PATCHBAY <span> / </span> A home maintenance notebook <div class="mobile-backup"><button class="secondary" data-action="export">Export backup</button><button class="secondary" data-action="import">Import backup</button><button class="quiet" data-action="clear">Clear workspace</button></div></footer>
+    </main>
+  </div>
+  <dialog id="dialog"><div id="dialog-body"></div></dialog>
+  <input id="import-file" type="file" accept="application/json,.json" hidden>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
